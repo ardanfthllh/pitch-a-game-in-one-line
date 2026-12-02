@@ -22,6 +22,14 @@ python3 main.py
 cat /output/entry.txt
 ```
 
+## Gate notes
+
+- Output is one line, 122 characters (gate: 1–140), naming the game
+  (BUG HUNT) and its hook, written to `/output/entry.txt`.
+- The program only creates the output folder and overwrites the file
+  inside it; it never deletes `/output` (the grader mounts it).
+- Standard library only, no network, no input data files.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
